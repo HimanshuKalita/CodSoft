@@ -1,0 +1,83 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    /* Deep dark background */
+    background-color: #0f172a; 
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.calculator {
+    background-color: #1e293b;
+    padding: 25px;
+    border-radius: 20px;
+    /* Neon glow effect */
+    box-shadow: 0px 0px 30px rgba(0, 0, 0, 0.5), 0px 0px 10px rgba(139, 92, 246, 0.3);
+}
+
+#display {
+    width: 100%;
+    height: 60px;
+    font-size: 28px;
+    text-align: right;
+    margin-bottom: 20px;
+    padding: 15px;
+    border-radius: 12px;
+    box-sizing: border-box;
+    border: 2px solid #334155;
+    background: #0f172a;
+    color: #38bdf8; /* Neon Blue text */
+    outline: none;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+}
+
+button {
+    padding: 20px;
+    font-size: 20px;
+    font-weight: bold;
+    border: none;
+    border-radius: 12px;
+    background-color: #334155;
+    color: #f1f5f9;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+button:hover {
+    background-color: #475569;
+    transform: translateY(-2px);
+}
+
+/* Vibrant Purple for Operators */
+.operator {
+    background-color: #7c3aed;
+    color: white;
+}
+
+.operator:hover {
+    background-color: #8b5cf6;
+    box-shadow: 0px 0px 15px rgba(124, 58, 237, 0.5);
+}
+
+/* Neon Cyan for the Equal button */
+#equal {
+    grid-row: span 2;
+    background-color: #06b6d4;
+    color: #0f172a;
+}
+
+#equal:hover {
+    background-color: #22d3ee;
+    box-shadow: 0px 0px 15px rgba(6, 182, 212, 0.6);
+}
+
+.zero {
+    grid-column: span 2;
+}
